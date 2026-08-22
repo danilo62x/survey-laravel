@@ -1,6 +1,6 @@
 @php($notificationKeys = ['response', 'weekly', 'closing'])
 
-<x-layout.app>
+<x-layout.app :pageTitle="$pageTitle ?? null">
     <div x-data="settingsPage()">
         <x-app.page-header title="settings.title" subtitle="settings.subtitle" />
 

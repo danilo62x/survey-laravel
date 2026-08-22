@@ -1,4 +1,4 @@
-<x-layout.app>
+<x-layout.app :pageTitle="$pageTitle ?? null">
     <div x-data="contactsPage()">
         <x-app.page-header title="contacts.title" subtitleText="$t('contacts.subtitle', { count: $store.survey.contacts.length })" />
 

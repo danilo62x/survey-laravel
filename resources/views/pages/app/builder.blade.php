@@ -14,7 +14,7 @@
 @php($covers = ['atendimento', 'mercado', 'evento', 'time', 'conceito', 'workshop'])
 @php($actions = ['pular-para', 'mostrar', 'esconder'])
 
-<x-layout.app>
+<x-layout.app :pageTitle="$pageTitle ?? null">
     <div x-data="builderPage({{ $surveyId }})">
         <template x-if="!survey">
             <div class="surface-card rounded-2xl border">

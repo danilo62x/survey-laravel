@@ -1,6 +1,6 @@
 @php($statuses = ['rascunho', 'publicado', 'encerrado'])
 
-<x-layout.app>
+<x-layout.app :pageTitle="$pageTitle ?? null">
     <div x-data="formsPage()">
         <x-app.page-header title="forms.title" subtitle="forms.subtitle">
             <x-slot:action>

@@ -1,4 +1,4 @@
-<x-layout.public>
+<x-layout.public :pageTitle="$pageTitle ?? null">
     <div class="mx-auto w-full max-w-3xl px-4 py-12 sm:px-6 lg:py-20" x-data="thanksPage(@js($slug))">
         <div class="surface-card rounded-3xl border p-6 text-center shadow-theme-lg sm:p-10">
             <span class="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-success-50 text-success-600 dark:bg-success-500/15">

@@ -1,4 +1,4 @@
-<x-layout.public>
+<x-layout.public :pageTitle="$pageTitle ?? null">
     <div x-data="fillPage(@js($slug))">
         {{-- Formulário inexistente --}}
         <template x-if="!survey">

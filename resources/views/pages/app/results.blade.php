@@ -1,6 +1,6 @@
 @php($sources = ['link', 'email', 'qr', 'incorporado'])
 
-<x-layout.app>
+<x-layout.app :pageTitle="$pageTitle ?? null">
     <div x-data="resultsPage({{ $surveyId }})">
         <template x-if="!survey">
             <div class="surface-card rounded-2xl border">

@@ -1,4 +1,4 @@
-<x-layout.app>
+<x-layout.app :pageTitle="$pageTitle ?? null">
     <div x-data="templatesLibraryPage()">
         <x-app.page-header title="templates.libraryTitle" subtitle="templates.librarySubtitle" />
 

@@ -1,4 +1,4 @@
-<x-layout.blank>
+<x-layout.blank :pageTitle="$pageTitle ?? null">
     <div class="flex min-h-screen flex-col items-center justify-center px-4 text-center"
         style="background-color: var(--tx-body-bg)" x-data>
         <span class="flex h-20 w-20 items-center justify-center rounded-3xl bg-brand-50 text-brand-500 dark:bg-brand-500/15">

@@ -1,4 +1,4 @@
-<x-layout.blank>
+<x-layout.blank :pageTitle="$pageTitle ?? null">
     <x-ui.auth-shell titleKey="auth.registerTitle" subtitleKey="auth.registerSubtitle">
         <form method="POST" action="{{ route('register.submit') }}" class="space-y-4"
             x-data="{ loading: false, accepted: false }" @submit="loading = true; $store.auth.setUser(null)">

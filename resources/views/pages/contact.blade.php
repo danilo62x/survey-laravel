@@ -6,7 +6,7 @@
 ])
 @php($subjects = ['demo', 'plan', 'support', 'other'])
 
-<x-layout.public>
+<x-layout.public :pageTitle="$pageTitle ?? null">
     <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16" x-data="contactPage()">
         <header class="max-w-2xl">
             <p class="text-sm font-semibold tracking-wider text-brand-500 uppercase" x-text="$t('contact.eyebrow')"></p>

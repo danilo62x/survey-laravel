@@ -13,7 +13,7 @@
 @php($steps = ['build', 'share', 'read'])
 @php($faq = ['logic', 'export', 'brand', 'limits', 'privacy'])
 
-<x-layout.public>
+<x-layout.public :pageTitle="$pageTitle ?? null">
     <div x-data="homePage()">
         {{-- Hero --}}
         <section class="relative overflow-hidden border-b border-themed">
